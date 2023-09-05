@@ -13,8 +13,10 @@
 [Remove address space builtin function](https://clang.llvm.org/docs/LanguageExtensions.html#remove-address-space-builtin-function)  
 [address-space](https://clang.llvm.org/docs/AttributeReference.html#address-space)  
 
-| Segment Register | Test Macro | Attribute Macro | `address_space` |
+| Segment Register | `address_space` | Test Macro | Attribute Macro |
 | --- | --- | --- | --- |
-| GS | `__SEG_GS` | `__seg_gs` | `__attribute__((address_space(256)))` |
-| FS | `__SEG_FS` | `__seg_fs` | `__attribute__((address_space(257)))` |
-| SS |  |  | `__attribute__((address_space(258)))` |
+| GS | `__attribute__((address_space(256)))` | `__SEG_GS` | `__seg_gs` |
+| FS | `__attribute__((address_space(257)))` | `__SEG_FS` | `__seg_fs` |
+| SS | `__attribute__((address_space(258)))` |  |  |
+
+Pointers with these attributes will be relative to the corresponding segment register. The attribute macros expand to the corresponding `__attribute__((address_space(X)))` attribute and the test macro indicates support, this is for GCC compatibility.
