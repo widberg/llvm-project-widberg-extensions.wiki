@@ -13,8 +13,8 @@
 [Remove address space builtin function](https://clang.llvm.org/docs/LanguageExtensions.html#remove-address-space-builtin-function)  
 [address-space](https://clang.llvm.org/docs/AttributeReference.html#address-space)  
 
-| Segment Register | Attribute Macro | `address_space` |
-| --- | --- | --- |
-| GS | `__seg_gs` | `__attribute__((address_space(256)))` |
-| FS | `__seg_fs` | `__attribute__((address_space(257)))` |
-| SS |  | `__attribute__((address_space(258)))` |
+| Segment Register | Test Macro | Attribute Macro | `address_space` |
+| --- | --- | --- | --- |
+| GS | `__SEG_GS` | `__seg_gs` | `__attribute__((address_space(256)))` |
+| FS | `__SEG_FS` | `__seg_fs` | `__attribute__((address_space(257)))` |
+| SS |  |  | `__attribute__((address_space(258)))` |
