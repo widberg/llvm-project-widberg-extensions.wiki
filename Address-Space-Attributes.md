@@ -4,7 +4,7 @@
 
 | Attribute | `X86_32` | `X86_64` |
 | --- | --- | --- |
-| [`__ptr32`](https://clang.llvm.org/docs/AttributeReference.html#ptr32) | Nop | Extended |
+| [`__ptr32`](https://clang.llvm.org/docs/AttributeReference.html#ptr32) | Nop | [Extended](#pointer-sign-extension-attributes) |
 | [`__ptr64`](https://clang.llvm.org/docs/AttributeReference.html#ptr64) | Truncated | Nop |
 
 ## Pointer Sign Extension Attributes
