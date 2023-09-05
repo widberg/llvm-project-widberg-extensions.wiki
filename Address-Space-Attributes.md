@@ -2,9 +2,9 @@
 [Remove address space builtin function](https://clang.llvm.org/docs/LanguageExtensions.html#remove-address-space-builtin-function)  
 [address-space](https://clang.llvm.org/docs/AttributeReference.html#address-space)  
 
-# Pointer Size Address Space Attributes
+## Pointer Size Address Space Attributes
 
-`-fms-extensions`
+[`-fms-extensions`](https://clang.llvm.org/docs/MSVCCompatibility.html)
 
 [`__ptr32`](https://clang.llvm.org/docs/AttributeReference.html#ptr32)  
 [`__ptr64`](https://clang.llvm.org/docs/AttributeReference.html#ptr64)  
