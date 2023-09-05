@@ -2,10 +2,21 @@
 
 [`-fms-extensions`](https://clang.llvm.org/docs/MSVCCompatibility.html)
 
-[`__ptr32`](https://clang.llvm.org/docs/AttributeReference.html#ptr32)  
-[`__ptr64`](https://clang.llvm.org/docs/AttributeReference.html#ptr64)  
-[`__sptr`](https://clang.llvm.org/docs/AttributeReference.html#sptr)  
-[`__uptr`](https://clang.llvm.org/docs/AttributeReference.html#uptr)  
+| Attribute | `X86_32` | `X86_64` |
+| --- | --- | --- |
+| [`__ptr32`](https://clang.llvm.org/docs/AttributeReference.html#ptr32) | Nop | Extended |
+| [`__ptr64`](https://clang.llvm.org/docs/AttributeReference.html#ptr64) | Truncated | Nop |
+
+## Pointer Sign Extension Attributes
+
+[`-fms-extensions`](https://clang.llvm.org/docs/MSVCCompatibility.html)
+
+Attributes that define the [sign extension](https://en.wikipedia.org/wiki/Sign_extension) behavior of a pointer attributed with `__ptr32` when cast to 64 bits.
+
+| Attribute | Extension |
+| --- | --- |
+| [`__sptr`](https://clang.llvm.org/docs/AttributeReference.html#sptr) | Sign extended |
+| [`__uptr`](https://clang.llvm.org/docs/AttributeReference.html#uptr) | Zero extended |
 
 ## Segment Register Relative Pointer Attributes
 
@@ -13,7 +24,7 @@
 [Remove address space builtin function](https://clang.llvm.org/docs/LanguageExtensions.html#remove-address-space-builtin-function)  
 [address-space](https://clang.llvm.org/docs/AttributeReference.html#address-space)  
 
-| Segment Register | `address_space` | Attribute Macro | Test Macro |
+| Segment Register | `__attribute__((address_space(X)))` | Attribute Macro | Test Macro |
 | --- | --- | --- | --- |
 | GS | `__attribute__((address_space(256)))` | `__seg_gs` | `__SEG_GS` |
 | FS | `__attribute__((address_space(257)))` | `__seg_fs` | `__SEG_FS` |
