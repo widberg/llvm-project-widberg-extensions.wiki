@@ -1,3 +1,5 @@
+[Microsoft-specific modifiers](https://learn.microsoft.com/en-us/cpp/cpp/sptr-uptr?view=msvc-170)  
+
 ## Pointer Size Address Space Attributes
 
 [`-fms-extensions`](https://clang.llvm.org/docs/MSVCCompatibility.html)
