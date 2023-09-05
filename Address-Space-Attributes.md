@@ -2,7 +2,7 @@
 
 ## Pointer Size Address Space Attributes
 
-[`-fms-extensions`](https://clang.llvm.org/docs/MSVCCompatibility.html)
+Requires [`-fms-extensions`](https://clang.llvm.org/docs/MSVCCompatibility.html)
 
 Attributes that define the size of a pointer type.
 
@@ -13,7 +13,7 @@ Attributes that define the size of a pointer type.
 
 ## Pointer Sign Extension Attributes
 
-[`-fms-extensions`](https://clang.llvm.org/docs/MSVCCompatibility.html)
+Requires [`-fms-extensions`](https://clang.llvm.org/docs/MSVCCompatibility.html)
 
 Attributes that define the [extension](https://en.wikipedia.org/wiki/Sign_extension) behavior of a pointer attributed with `__ptr32` when cast to 64 bits.
 
