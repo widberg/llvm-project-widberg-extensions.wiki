@@ -2,6 +2,8 @@
 
 [`-fms-extensions`](https://clang.llvm.org/docs/MSVCCompatibility.html)
 
+Attributes that define the size of a pointer type.
+
 | Attribute | `X86_32` | `X86_64` |
 | --- | --- | --- |
 | [`__ptr32`](https://clang.llvm.org/docs/AttributeReference.html#ptr32) | Nop | [Extended](#pointer-sign-extension-attributes) |
@@ -11,7 +13,7 @@
 
 [`-fms-extensions`](https://clang.llvm.org/docs/MSVCCompatibility.html)
 
-Attributes that define the [sign extension](https://en.wikipedia.org/wiki/Sign_extension) behavior of a pointer attributed with `__ptr32` when cast to 64 bits.
+Attributes that define the [extension](https://en.wikipedia.org/wiki/Sign_extension) behavior of a pointer attributed with `__ptr32` when cast to 64 bits.
 
 | Attribute | Extension |
 | --- | --- |
