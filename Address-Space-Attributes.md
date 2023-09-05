@@ -1,6 +1,11 @@
 [Memory references to specified segments](https://clang.llvm.org/docs/LanguageExtensions.html#memory-references-to-specified-segments)  
 [Remove address space builtin function](https://clang.llvm.org/docs/LanguageExtensions.html#remove-address-space-builtin-function)  
 [address-space](https://clang.llvm.org/docs/AttributeReference.html#address-space)  
+
+# Pointer Size Address Space Attributes
+
+`-fms-extensions`
+
 [`__ptr32`](https://clang.llvm.org/docs/AttributeReference.html#ptr32)  
 [`__ptr64`](https://clang.llvm.org/docs/AttributeReference.html#ptr64)  
 [`__sptr`](https://clang.llvm.org/docs/AttributeReference.html#sptr)  
