@@ -27,3 +27,5 @@ const char *get_player_name_from_shifted_pos_pointer(const vec3f_t *__shifted(pl
 `const vec3f_t *__shifted(player_t, __builtin_offsetof(player_t, position)) pos`
 
 `CONTAINING_RECORD(pos, player_t, position)`
+
+`#define ADJ(value) ((__parentof(value) *)((char *)(value) - __deltaof(value)))`
